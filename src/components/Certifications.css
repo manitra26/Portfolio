@@ -1,0 +1,90 @@
+.certifications-section {
+  padding: 80px 0;
+  background: #0a0a1a;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.certification-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.certification-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.cert-badge {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+  border-radius: 50%;
+  opacity: 0.1;
+  transition: all 0.3s ease;
+}
+
+.certification-card:hover .cert-badge {
+  opacity: 0.2;
+  transform: scale(1.2);
+}
+
+.cert-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(139, 92, 246, 0.2));
+  border-radius: 12px;
+  font-size: 24px;
+  color: #8B5CF6;
+  margin-bottom: 16px;
+}
+
+.cert-content h3 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.cert-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.cert-issuer {
+  color: #A78BFA;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cert-year {
+  color: #6B7280;
+  font-size: 12px;
+  padding: 2px 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 9999px;
+}
+
+.cert-content p {
+  color: #9CA3AF;
+  font-size: 14px;
+  line-height: 1.6;
+}
