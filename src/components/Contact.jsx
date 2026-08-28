@@ -75,9 +75,9 @@ const Contact = () => {
             </div>
 
             <div className="social-links">
-              <a href="#" className="social-link"><FaLinkedin /></a>
-              <a href="#" className="social-link"><FaGithub /></a>
-              <a href="#" className="social-link"><FaTwitter /></a>
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" className="social-link"><FaLinkedin /></a>
+              <a href="https://github.com/manitra26" target="_blank" rel="noopener noreferrer" className="social-link"><FaGithub /></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="social-link"><FaTwitter /></a>
             </div>
           </motion.div>
 
